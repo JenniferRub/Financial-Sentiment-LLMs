@@ -1,0 +1,4 @@
+Model A,Model B,Only A correct,Only B correct,P-value,Adjusted p-value,Significant at 5%
+GPT-2,ChatGPT,53,56,0.8481947835965661,1.0,False
+GPT-2,Claude,48,52,0.7643534344026669,1.0,False
+ChatGPT,Claude,40,41,1.0,1.0,False
