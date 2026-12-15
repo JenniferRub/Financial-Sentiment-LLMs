@@ -1,4 +1,6 @@
-.env
+.virtual_documents/
+data/
+notebooks/.env
 .venv/
 __pycache__/
 .ipynb_checkpoints/
@@ -7,3 +9,7 @@ __pycache__/
 *.pt
 *.ckpt
 *.safetensors
+
+/notebooks/
+
+.env
